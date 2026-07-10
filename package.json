@@ -1,0 +1,18 @@
+{
+  "name": "goseller-vercel",
+  "version": "1.0.0",
+  "description": "Goseller - Plataforma de catálogo com persistência DB",
+  "main": "api/handler.js",
+  "scripts": {
+    "dev": "node api/handler.js",
+    "start": "node api/handler.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "cookie-parser": "^1.4.6"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
